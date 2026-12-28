@@ -5,7 +5,7 @@ Cloudflare Workers with Workers AI: no server, no database, no API keys. On the
 free plan the only thing you pay for is the domain.
 
 Maple Street Bakery is fictional. This is the project built in the YacOps video
-"I Built a Website With an AI Chatbot for $0/Month".
+["I Built a Website With an AI Chatbot for $0/Month"](https://youtu.be/N-YyINFSdqw).
 
 It uses `cf`, the Cloudflare CLI that replaced Wrangler in December 2026.
 `npm create cloudflare` no longer creates projects.
