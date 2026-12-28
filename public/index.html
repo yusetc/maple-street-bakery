@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<meta name="robots" content="noindex, nofollow" />
+		<meta
+			name="description"
+			content="Maple Street Bakery: sourdough, croissants and coffee, baked every morning in Fairview."
+		/>
+		<title>Maple Street Bakery</title>
+		<link rel="icon" href="data:," />
+		<link rel="stylesheet" href="/styles.css" />
+	</head>
+	<body>
+		<div class="top">
+			<p class="demo-note" role="note">
+				Demo site for a tutorial. Maple Street Bakery is fictional.
+			</p>
+			<header class="bar">
+				<a class="brand" href="#home">Maple Street <span>Bakery</span></a>
+				<nav aria-label="Sections">
+					<a href="#menu">Menu</a>
+					<a href="#visit">Visit</a>
+					<a href="#questions">Questions</a>
+				</nav>
+			</header>
+		</div>
+
+		<main id="home">
+			<section class="hero">
+				<p class="kicker">Neighborhood bakery · Fairview</p>
+				<h1>Bread worth getting up early for</h1>
+				<p class="lead">
+					Sourdough, croissants and coffee, baked in the shop every morning. When it's gone, it's
+					gone.
+				</p>
+				<div class="actions">
+					<button type="button" class="open-assistant">Ask the assistant</button>
+					<a class="button secondary" href="tel:+15550100142">Call the shop</a>
+				</div>
+				<dl class="facts">
+					<div>
+						<dt>Address</dt>
+						<dd>12 Maple Street, Fairview</dd>
+					</div>
+					<div>
+						<dt>Hours</dt>
+						<dd>Tue to Fri 7 to 6 · Sat 8 to 4 · Sun 8 to 1</dd>
+					</div>
+					<div>
+						<dt>Phone</dt>
+						<dd><a href="tel:+15550100142">(555) 010-0142</a></dd>
+					</div>
+				</dl>
+			</section>
+
+			<section id="menu" class="block">
+				<h2>From the oven</h2>
+				<p class="intro">A short menu, made well. Bread usually sells out by mid-afternoon.</p>
+				<ul class="grid">
+					<li>
+						<h3>Sourdough loaf</h3>
+						<p>Slow fermented, dark crust.</p>
+						<span class="price">$7</span>
+					</li>
+					<li>
+						<h3>Baguette</h3>
+						<p>Baked twice a day.</p>
+						<span class="price">$3.50</span>
+					</li>
+					<li>
+						<h3>Butter croissant</h3>
+						<p>Laminated by hand.</p>
+						<span class="price">$3.25</span>
+					</li>
+					<li>
+						<h3>Cinnamon roll</h3>
+						<p>Soft, with a light glaze.</p>
+						<span class="price">$4</span>
+					</li>
+					<li>
+						<h3>Blueberry muffin</h3>
+						<p>More fruit than muffin.</p>
+						<span class="price">$3</span>
+					</li>
+					<li>
+						<h3>Seasonal fruit tart</h3>
+						<p>Whatever is ripe this week.</p>
+						<span class="price">$6</span>
+					</li>
+					<li>
+						<h3>Filter coffee</h3>
+						<p>Fresh pot every half hour.</p>
+						<span class="price">$2.50</span>
+					</li>
+				</ul>
+				<p class="nudge">
+					Not sure what to get?
+					<button type="button" class="link open-assistant">Ask the assistant</button>
+				</p>
+			</section>
+
+			<section id="visit" class="block alt">
+				<h2>Visit us</h2>
+				<div class="two-columns">
+					<div>
+						<h3>12 Maple Street</h3>
+						<p>Fairview. Pickup only: we don't deliver.</p>
+						<p>Custom cakes are ordered by phone, at least three days ahead.</p>
+					</div>
+					<table class="hours">
+						<caption>
+							Opening hours
+						</caption>
+						<tbody>
+							<tr>
+								<th scope="row">Monday</th>
+								<td>Closed</td>
+							</tr>
+							<tr>
+								<th scope="row">Tuesday to Friday</th>
+								<td>7:00 am to 6:00 pm</td>
+							</tr>
+							<tr>
+								<th scope="row">Saturday</th>
+								<td>8:00 am to 4:00 pm</td>
+							</tr>
+							<tr>
+								<th scope="row">Sunday</th>
+								<td>8:00 am to 1:00 pm</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</section>
+
+			<section id="questions" class="block">
+				<h2>Common questions</h2>
+				<details>
+					<summary>Do you deliver?</summary>
+					<p>No. Everything is pickup at the shop.</p>
+				</details>
+				<details>
+					<summary>Can I order a custom cake?</summary>
+					<p>Yes, by phone and at least three days ahead: (555) 010-0142.</p>
+				</details>
+				<details>
+					<summary>Are you open on Mondays?</summary>
+					<p>No. We are closed on Mondays.</p>
+				</details>
+				<details>
+					<summary>I have an allergy. What can I eat?</summary>
+					<p>Please call the shop and we will go through the ingredients with you.</p>
+				</details>
+			</section>
+		</main>
+
+		<footer class="foot">
+			<p>
+				<strong>Maple Street Bakery</strong><br />12 Maple Street, Fairview ·
+				<a href="tel:+15550100142">(555) 010-0142</a>
+			</p>
+			<p class="small">
+				Demo site. The business, its address and its phone number are fictional. Chat messages are
+				processed to answer you and are not stored.
+			</p>
+		</footer>
+
+		<button
+			type="button"
+			id="launcher"
+			class="launcher open-assistant"
+			aria-controls="assistant"
+			aria-expanded="false"
+		>
+			Questions?
+		</button>
+
+		<aside id="assistant" class="panel" role="dialog" aria-labelledby="assistant-title" hidden>
+			<div class="panel-head">
+				<h2 id="assistant-title">Bakery assistant</h2>
+				<button type="button" id="close" class="close" aria-label="Close the assistant">×</button>
+			</div>
+
+			<div class="panel-body">
+				<div id="messages" class="messages" aria-live="polite"></div>
+
+				<div id="suggestions" class="suggestions">
+					<button type="button">What time do you open on Saturday?</button>
+					<button type="button">How much is a sourdough loaf?</button>
+					<button type="button">How much is a wedding cake?</button>
+					<button type="button">Do you deliver?</button>
+				</div>
+
+				<form id="chat-form" class="entry">
+					<label for="text" class="hidden-label">Type your message</label>
+					<input
+						id="text"
+						type="text"
+						maxlength="600"
+						autocomplete="off"
+						placeholder="Type your question"
+						required
+					/>
+					<button type="submit">Send</button>
+				</form>
+				<p id="chat-error" class="error" role="alert" hidden></p>
+				<p class="small">Automated assistant. Messages are not stored.</p>
+			</div>
+		</aside>
+
+		<script src="/app.js" defer></script>
+	</body>
+</html>
